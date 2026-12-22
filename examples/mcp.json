@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "macbookm6toolz": {
+      "command": "/absolute/path/to/macbookm6toolz/.venv/bin/python",
+      "args": ["/absolute/path/to/macbookm6toolz/mcp_server.py"]
+    }
+  }
+}

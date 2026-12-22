@@ -1,0 +1,9 @@
+{
+  "name": "studio",
+  "description": "Video preflight, photo inventory and production planning",
+  "tools": {
+    "inventory": "Count media and bytes by extension in one folder tree without opening files",
+    "probe": "Check video and audio streams, codec, frame rate, dimensions and duration with ffprobe",
+    "project": "Preview a new shoot or edit folder structure. Add --apply to create it"
+  }
+}

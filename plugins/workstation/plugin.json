@@ -1,0 +1,8 @@
+{
+  "name": "workstation",
+  "description": "Local model drafting and development checks",
+  "tools": {
+    "draft": "Send a short stdin prompt to a selected model on loopback Ollama",
+    "git-report": "Inspect the current Git worktree for changed paths and whitespace errors"
+  }
+}

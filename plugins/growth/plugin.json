@@ -1,0 +1,8 @@
+{
+  "name": "growth",
+  "description": "Offline marketing analytics and campaign tracking",
+  "tools": {
+    "metrics": "Summarise campaign CSV spend, CTR, CPC, conversion rate, CPA and ROAS",
+    "utm": "Build a tagged campaign URL without visiting it"
+  }
+}
