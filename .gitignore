@@ -1,0 +1,22 @@
+# Machine-local data and output
+.local/
+private/
+outputs/
+.env
+.env.*
+!.env.example
+*.local.json
+*.pem
+*.key
+*.p12
+*.sqlite*
+*.log
+*.gguf
+*.safetensors
+*.mlmodelc/
+.DS_Store
+.venv/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.coverage
